@@ -1,0 +1,139 @@
+/* ================= SERVICES PAGE - DigitalBoost Services ================= */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F5F7FB;
+  color: #333;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+.container { width: 90%; max-width: 1200px; margin: auto; }
+.center { text-align: center; }
+
+/* ================= HEADER ================= */
+.header {
+  background: #3F3D56;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+.logo { color: #fff; font-size: 1.5rem; font-weight: 700; }
+.logo span { color: #FF6F20; }
+.nav-list { display: flex; gap: 1.6rem; list-style: none; }
+.nav-list a { color: #fff; font-size: .95rem; }
+.nav-list a.active, .nav-list a:hover { color: #FF6F20; }
+
+/* ================= BUTTON ================= */
+.btn {
+  display: inline-block;
+  padding: .7rem 1.8rem;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+.btn.primary { background: #FF6F20; color: #fff; }
+.btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255,111,32,.3);
+}
+
+/* ================= HERO ================= */
+.services-hero {
+  background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1553877522-43269d4ea984");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 5rem 0;
+  text-align: center;
+}
+.services-hero h1 { font-size: 2.6rem; margin-bottom: .6rem; }
+.services-hero p { max-width: 620px; margin: auto; }
+
+/* ================= SERVICES GRID ================= */
+.services-page { padding: 4rem 0; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+.service-card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,.06);
+  transition: .3s;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(0,0,0,.1);
+}
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.service-card h3 { margin: 1.4rem 1.5rem .4rem; color: #3F3D56; }
+.service-card p { margin: 0 1.5rem .8rem; font-size: .95rem; color: #555; }
+.service-card ul { margin: 0 1.5rem 1.6rem; }
+.service-card li { font-size: .9rem; margin-bottom: .4rem; }
+.service-card li i { color: #00ADEF; margin-right: .4rem; }
+.service-ideal { font-size: .85rem !important; color: #00ADEF !important; font-weight: 500; margin-bottom: .8rem !important; }
+.service-cta {
+  display: block;
+  text-align: center;
+  padding: .7rem;
+  margin: 0 1.5rem 1.5rem;
+  background: #3F3D56;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: .3s;
+}
+.service-cta:hover { background: #FF6F20; }
+
+/* ================= CTA ================= */
+.services-cta { background: #EEF3FF; padding: 4rem 0; }
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.cta-grid img { width: 100%; max-width: 420px; border-radius: 18px; }
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #2f2d43;
+  color: #fff;
+  padding: 3rem 0 1rem;
+}
+.footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.footer h3 span { color: #FF6F20; }
+.footer-bottom { text-align: center; opacity: .8; }
+.footer ul { list-style: none; }
+.footer a { color: #fff; }
+.footer-social { margin-top: 1rem; display: flex; gap: 1rem; }
+.footer-social a { font-size: 1.2rem; }
+.footer-social a:hover { color: #FF6F20; }
+.footer-serving { margin-top: 1rem; font-size: .85rem; opacity: .8; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .services-grid, .cta-grid { grid-template-columns: 1fr; }
+  .services-hero h1 { font-size: 2.2rem; }
+  .footer-inner { grid-template-columns: 1fr; }
+}

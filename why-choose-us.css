@@ -1,0 +1,239 @@
+/* ================= WHY CHOOSE US PAGE ================= */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F5F7FB;
+  color: #333;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+.container { width: 90%; max-width: 1200px; margin: auto; }
+.center { text-align: center; }
+
+/* ================= HEADER ================= */
+.header {
+  background: #3F3D56;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+.logo { color: #fff; font-size: 1.5rem; font-weight: 700; }
+.logo span { color: #FF6F20; }
+.nav-list { display: flex; gap: 1.6rem; list-style: none; }
+.nav-list a { color: #fff; font-size: .95rem; }
+.nav-list a.active, .nav-list a:hover { color: #FF6F20; }
+
+/* ================= HERO ================= */
+.why-hero {
+  background:
+    linear-gradient(rgba(63,61,86,.85), rgba(63,61,86,.85)),
+    url("assets/Inspiring Meeting in a Stylish Office.jpg") center/cover no-repeat;
+  padding: 5rem 0;
+  color: #fff;
+  text-align: center;
+}
+.why-hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+.why-hero p { max-width: 650px; margin: auto; font-size: 1.1rem; }
+
+/* ================= INTRO ================= */
+.why-intro { padding: 4rem 0; background: #fff; }
+.intro-content { max-width: 800px; margin: auto; text-align: center; }
+.intro-content h2 { color: #3F3D56; margin-bottom: 1.5rem; font-size: 2rem; }
+.intro-content p { color: #555; margin-bottom: 1rem; font-size: 1.05rem; }
+
+/* ================= STATS ================= */
+.why-stats { background: #EEF3FF; padding: 3rem 0; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  gap: 2rem;
+}
+.stats-grid h3 { color: #FF6F20; font-size: 2.2rem; margin-bottom: .3rem; }
+.stats-grid p { color: #3F3D56; font-weight: 500; }
+
+/* ================= DIFFERENT CARDS ================= */
+.why-different { padding: 5rem 0; background: #F5F7FB; }
+.why-different h2 { color: #3F3D56; margin-bottom: 3rem; font-size: 2rem; }
+.different-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+.different-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+  transition: .3s;
+}
+.different-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.1);
+}
+.different-card i {
+  font-size: 2.5rem;
+  color: #FF6F20;
+  margin-bottom: 1.2rem;
+}
+.different-card h4 {
+  color: #3F3D56;
+  margin-bottom: .8rem;
+  font-size: 1.15rem;
+}
+.different-card p { color: #666; font-size: .95rem; }
+
+/* ================= PROOF STRIP ================= */
+.proof-strip {
+  background: linear-gradient(135deg, #3F3D56 0%, #2f2d43 100%);
+  padding: 2rem 0;
+  text-align: center;
+}
+.proof-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.proof-item {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.proof-item i {
+  color: #FF6F20;
+  font-size: 1.2rem;
+}
+.proof-divider {
+  color: #555;
+  font-size: 1.5rem;
+}
+
+/* ================= PROCESS / APPROACH ================= */
+.why-process { padding: 5rem 0; background: #fff; }
+.why-process h2 { color: #3F3D56; margin-bottom: .5rem; font-size: 2rem; }
+.process-sub { text-align: center; color: #666; margin-bottom: 3rem; font-size: 1rem; }
+
+.approach-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.approach-card {
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  width: 250px;
+  transition: all 0.3s ease;
+}
+.approach-card:hover {
+  border-color: #FF6F20;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.approach-icon {
+  margin-bottom: 1rem;
+}
+.approach-icon .step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #FF6F20, #ff8c42);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.approach-content h4 {
+  color: #3F3D56;
+  font-size: 1.15rem;
+  margin-bottom: .6rem;
+}
+.approach-content p {
+  color: #666;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.approach-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-size: 1.5rem;
+  padding-top: 2rem;
+}
+
+/* ================= CTA ================= */
+.why-cta {
+  background:
+    linear-gradient(rgba(63,61,86,.9), rgba(63,61,86,.9)),
+    url("assets/Inspiring Meeting in a Stylish Office.jpg") center/cover no-repeat;
+  padding: 5rem 0;
+  color: #fff;
+}
+.why-cta h2 { margin-bottom: 1rem; font-size: 2.2rem; }
+.why-cta p { margin-bottom: 2rem; font-size: 1.1rem; }
+
+.btn {
+  display: inline-block;
+  padding: .8rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+.btn.primary { background: #FF6F20; color: #fff; }
+.btn.primary:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(255,111,32,.4); }
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #2f2d43;
+  color: #fff;
+  padding: 3rem 0 1rem;
+}
+.footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.footer h3 span { color: #FF6F20; }
+.footer-bottom { text-align: center; margin-top: 2rem; opacity: .8; }
+.footer a { color: #fff; }
+.footer-social { margin-top: 1rem; display: flex; gap: 1rem; }
+.footer-social a { font-size: 1.2rem; }
+.footer-social a:hover { color: #FF6F20; }
+.footer-serving { margin-top: 1rem; font-size: .85rem; opacity: .8; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .stats-grid, .different-grid, .footer-inner {
+    grid-template-columns: 1fr;
+  }
+  .nav-list { gap: 1rem; }
+  .why-hero h1 { font-size: 2.2rem; }
+  .intro-content h2, .why-different h2, .why-process h2 { font-size: 1.7rem; }
+  .proof-items { flex-direction: column; gap: 1rem; }
+  .proof-divider { display: none; }
+  .approach-grid { flex-direction: column; align-items: center; }
+  .approach-arrow { transform: rotate(90deg); padding: 0; }
+}
